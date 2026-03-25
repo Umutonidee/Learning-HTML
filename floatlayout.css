@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: darkgray;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+}
+nav{
+    float: left;
+    background-color: lightgray;
+    color: blue;
+text-decoration: underline;
+padding: 20px;
+height: 300px;
+width: 30%;
+}
+nav ul{
+    list-style-type: none;
+    padding: 0;
+}
+article{
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: white;
+  color: black;
+}
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+/* Clear floats after the columns */
+
+footer {
+  background-color: darkgray;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}

@@ -1,0 +1,90 @@
+.dee {
+  color: pink;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hee {
+  color: black;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.shee {
+  color: aquamarine;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.wee {
+  color: blueviolet;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+thead {
+  background: #2c2c3e;
+  color: white;
+}
+
+body {
+  margin: 200px;
+  /* margin: 0; removes the browser’s default spacing so 
+    your layout starts exactly at the edges. */
+  font-family: Arial, sans-serif;
+  height:100vh;
+  /* This makes the element take up the entire height of the screen, no matter the device. */
+  display: flex;
+  /* All direct child elements of <body> (like div, h1, etc.) are laid out in a row by default */
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a5acd, #ff6ec7);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.chip {
+  background: white;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  /* 0 → no horizontal shift (shadow stays centered left/right)
+10px → shadow moves downward
+25px → blur amount (makes it soft)
+rgba(0, 0, 0, 0.2) → black shadow with 20% opacity */
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  font-weight: normal;
+}
+
+tbody tr:nth-child(even) {
+  background: #f3f3f3;
+}
+
+tbody tr:nth-child(odd) {
+  background: #eaeaea;
+}
+
+tbody tr:hover {
+  background: #dcdcdc;
+}
+
+td:last-child,
+th:last-child {
+  text-align: right;
+  /*td:last-child
+Targets the last <td> (cell) in every table row
+  th:last-child
+Targets the last <th> (header cell) in each header row
+  text-align: right;
+Aligns the text inside those cells to the right  */
+}

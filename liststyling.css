@@ -1,0 +1,35 @@
+ul {
+    list-style: none;
+    margin: 0;
+    overflow: hidden;
+    padding: 0;
+    background-color: none;
+}
+
+li {
+    float: left;
+}
+
+li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+
+}
+
+li a:hover {
+    background-color: paleturquoise;
+}
+
+body{
+    background-image:url(photo-1518655048521-f130df041f66.avif) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+div{
+    width: 120px;
+    height: 300px;
+    background-color: beige;
+}
